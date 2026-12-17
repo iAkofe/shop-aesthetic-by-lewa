@@ -1,0 +1,74 @@
+[
+  {
+    "id": "b935f132-c259-4180-9afe-271fcceba959",
+    "name": "Sample: Delicate necklace",
+    "category": "Jewellery",
+    "price": 5000,
+    "stock": 7,
+    "description": "An understated piece to wear your way. Sample product and price.",
+    "image": "assets/jewellery.jpg"
+  },
+  {
+    "id": "10bc42bc-aa0a-4779-ab15-b586d5328869",
+    "name": "Sample: Easy tote",
+    "category": "Tote bags",
+    "price": 7500,
+    "stock": 0,
+    "description": "A practical tote for your daily essentials. Sample product and price.",
+    "image": "assets/tote.jpg"
+  },
+  {
+    "id": "74dfdb83-7503-4c3d-af9b-e5ab684fcc16",
+    "name": "Sample: Daily cup",
+    "category": "Bottles & cups",
+    "price": 5500,
+    "stock": 6,
+    "description": "A cup for your favourite drink. Sample product and price.",
+    "image": "assets/drinkware.jpg"
+  },
+  {
+    "id": "753dedcc-6f5e-4ea7-920d-f6c1be8a2491",
+    "name": "Sample: Weekend carryall",
+    "category": "Bags",
+    "price": 15000,
+    "stock": 4,
+    "description": "A bag with room for the little extras. Sample product and price.",
+    "image": "assets/bags.jpg"
+  },
+  {
+    "id": "64d27f4e-391a-45da-9cad-ee1b1054bb18",
+    "name": "Sample: Golden hoops",
+    "category": "Jewellery",
+    "price": 4500,
+    "stock": 10,
+    "description": "A simple pair of hoops for everyday wear. Sample product and price.",
+    "image": "assets/jewellery.jpg"
+  },
+  {
+    "id": "591e04d2-26b9-4e3d-8d3c-e7b0d0e281eb",
+    "name": "Sample: On-the-go bottle",
+    "category": "Bottles & cups",
+    "price": 6500,
+    "stock": 12,
+    "description": "An everyday bottle for your desk or your bag. Sample product and price.",
+    "image": "assets/drinkware.jpg"
+  },
+  {
+    "id": "b9623bf5-598a-4856-99d8-4ecc93ada31b",
+    "name": "Sample: Little day bag",
+    "category": "Bags",
+    "price": 12500,
+    "stock": 5,
+    "description": "A compact companion for days out. Sample product and price.",
+    "image": "assets/bags.jpg"
+  },
+  {
+    "id": "7e57b0f6-9490-4513-ad9b-5b6328b4586d",
+    "name": "Sample: The everyday tote",
+    "category": "Tote bags",
+    "price": 8500,
+    "stock": 8,
+    "description": "A roomy carryall for the things you take everywhere. Sample product and price.",
+    "image": "assets/tote.jpg"
+  }
+]
