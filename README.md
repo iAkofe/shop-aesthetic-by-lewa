@@ -6,6 +6,6 @@ The live API in `api/index.js` has no initial-setup route. The `setup.html` and 
 
 Run local security checks with `node --test tests/security.test.js` after installing dependencies. These tests mock the database; production catalogue connectivity was verified separately. Product images can be uploaded to the public Vercel Blob store or supplied as image URLs. Uploads support JPEG, PNG, and WebP files up to 3 MB. Checkout, payment, orders, customer accounts, password recovery, and automated backups are not yet implemented.
 
-To deploy changes, upload the public storefront files, `api/index.js`, `vercel.json`, `package.json`, `package-lock.json`, and assets to the existing Vercel project. This project is not connected to a Git repository, so changes do not deploy automatically.
+Push changes to `main` to deploy to the existing Vercel production project. Other branches receive preview deployments. The `.vercelignore` file keeps tests and maintenance files out of deployments; secrets remain in Vercel environment variables and must not be committed.
 
 Product options support colour and/or size combinations, each with its own stock count, optional price, and up to 10 images. An option without a price uses the product's base price. Additional general product images appear in the swipeable gallery. The `options` JSON column on `products` was added without changing existing products.
